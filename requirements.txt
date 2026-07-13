@@ -1,0 +1,5 @@
+fastmcp
+openai
+tavily-python
+akshare
+python-dotenv
