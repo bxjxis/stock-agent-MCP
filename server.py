@@ -195,8 +195,6 @@ def portfolio_review(holdings: str) -> str:
 
 
 if __name__ == "__main__":
-    port = os.getenv("PORT")  # Railway 自动注入 PORT
-    if port:
-        mcp.run(transport="sse", host="0.0.0.0", port=int(port))
-    else:
-        mcp.run(transport="stdio")  # 本地开发
+    port = int(os.getenv("PORT", 8000))
+    host = os.getenv("HOST", "127.0.0.1")  # 默认只监听本机，不暴露公网
+    mcp.run(transport="sse", host=host, port=port)
