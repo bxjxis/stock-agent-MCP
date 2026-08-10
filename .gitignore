@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Nested repos (tracked in their own repos)
+ai-berkshire/
+claude-trading-skills/
+
+# Generated outputs
+reports/
+market_breadth_*.json
+market_breadth_*.md
+market_breadth_history.json
+test_output.md
+test_team_output.md
+截图/
